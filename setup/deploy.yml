@@ -1,0 +1,47 @@
+name: Publish website
+
+# Publishes the SpanishBridge website with GitHub Pages every time a change
+# reaches the main branch. Copies index.html and assets/ into _site and deploys
+# that, so CLAUDE.md, README.md and the setup files are never published.
+#
+# One-time requirement (done by the owner in the GitHub website):
+#   Settings -> Pages -> Build and deployment -> Source: "GitHub Actions"
+# Without it the first run stops with "Create Pages site failed".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect website files
+        run: |
+          mkdir _site
+          cp -r index.html assets _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
