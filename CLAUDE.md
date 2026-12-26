@@ -78,9 +78,8 @@ you pick teacher, day and time.
 ## Content rules
 
 - **Only real facts.** Every number, credential and review comes from the current
-  spanishbridge.net. Never invent statistics, ratings or success rates. Where a real
-  figure is missing, show a visible placeholder in [square brackets], like the
-  "[XX]%" in the stats band, and tell the owner.
+  spanishbridge.net or from the owner. Use the confirmed offer below. Never invent
+  statistics, ratings or success rates. Flag missing figures to the owner.
 - **Reviews are quoted word for word.** Use "…" where text is left out. Never
   reword a student's quote.
 - No made-up students, teachers or companies.
@@ -110,7 +109,7 @@ you pick teacher, day and time.
    four-step lesson timeline
 6. Three simple steps: three outlined cards
 7. Pricing banner, light cream: $0 first lesson, $32 per lesson
-8. Stats band, dark teal: 400+ students, 14,000+ lessons, 20 countries, [XX]%
+8. Stats band, dark teal: 400+ students, 14,000+ lessons, 20 countries
 9. Booking: "Ready when you are. Pick a time." with the interactive booking card
 10. Comparison table: SpanishBridge vs language apps vs tutor marketplaces
 11. Teachers: Ulises Flores and Jairo Cisneros
@@ -120,6 +119,10 @@ you pick teacher, day and time.
 
 ## Decisions the owner has already made (don't undo without asking)
 
+- Both the free trial and each paid lesson last **50 minutes**. The trial is free.
+  Each subsequent lesson costs **$32 USD**.
+- Keep the stats band to three items. Leave out any discount until the owner
+  confirms a promotion.
 - The hero **explains first**: no booking calendar in the hero. The booking card
   sits directly below the stats band.
 - The company logos are in **full colour**, in this order: Meta, Nike, Salesforce,
@@ -138,12 +141,7 @@ you pick teacher, day and time.
 
 ## Open items to settle before the site goes live
 
-- **Price:** the old site shows both $32 and $30 per lesson. This design uses $32.
-- **Free lesson length:** the old site says both 55 and 30 minutes. This design
-  uses 55.
 - **Track record:** "14,000+ lessons" vs "15,000+ hours". Pick one figure.
-- **"[XX]%" in the stats band** is a placeholder for a real figure (for example, the
-  share of trial students who continue). Remove it if there's no real number.
 - **Confirm** there really are students from Salesforce and from France (neither
   appears in the current reviews), and get students' permission to show their
   employers' names and logos.

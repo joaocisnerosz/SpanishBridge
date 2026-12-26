@@ -132,14 +132,12 @@ repository. For example:
 
 ## Before you show the world
 
-The design uses real information from today's spanishbridge.net, but a few things
-need your decision first. Claude knows about these and can help you fix each one:
+The first lesson is free. Each subsequent lesson costs **$32 USD**. All lessons,
+including the trial, last **50 minutes**. The page currently shows no discount.
 
-- **Price:** the old site shows both **$32** and **$30**. Which is right?
-- **Free lesson length:** the old site says both **55** and **30 minutes**.
+Check these details before launch.
+
 - **"14,000+ lessons" or "15,000+ hours"?** Choose one.
-- **"[XX]%"** in the dark teal numbers band is a placeholder for a real figure, for
-  example how many trial students continue. Remove it if you don't have one.
 - **Students from Salesforce and France:** keep them only if they're real. It's
   also polite to ask students before showing their employer's name or logo.
 - **Buttons:** "Book free lesson" and "Log in" don't go anywhere yet. Tell Claude
