@@ -137,9 +137,7 @@ including the trial, last **50 minutes**. The page currently shows no discount.
 
 Check these details before launch.
 
-- **"14,000+ lessons" or "15,000+ hours"?** Choose one.
-- **Students from Salesforce and France:** keep them only if they're real. It's
-  also polite to ask students before showing their employer's name or logo.
+- Check permission to show student affiliations and company logos.
 - **Buttons:** "Book free lesson" and "Log in" don't go anywhere yet. Tell Claude
   where they should lead.
 - **When you're ready to go live,** tell Claude: "We're launching, please let search

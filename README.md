@@ -21,6 +21,6 @@ certified teachers. Its goal is to get visitors to book the free first lesson.
 | `CLAUDE.md` | Project briefing, design system and decisions so far, for Claude |
 | `GETTING-STARTED.md` | Step-by-step setup guide for the owner |
 
-Content, statistics, credentials and reviews come from the current
-spanishbridge.net. See "Open items" in `CLAUDE.md` for what to confirm before
-launch.
+The owner confirmed the current offer and teaching statistics. The reviews
+come from spanishbridge.net. See "Open items" in `CLAUDE.md` for details
+to check before launch.

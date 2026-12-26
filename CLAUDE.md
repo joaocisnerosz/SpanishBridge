@@ -33,7 +33,7 @@ outstanding teachers and real results.
   JavaScript at the bottom for the booking card. No frameworks, no build step. Keep
   it that way unless the owner asks for something that truly needs more.
 - `assets/img/` — photos, flags and company logos. The teacher photos, student
-  photos, flags and SpanishBridge shield all come from the current spanishbridge.net.
+  photos and SpanishBridge shield come from the current spanishbridge.net.
 - `setup/deploy.yml` — the publishing instructions (see "First-time setup").
 - `GETTING-STARTED.md` — the owner's own setup guide. `README.md` — a short summary.
 
@@ -103,13 +103,13 @@ you pick teacher, day and time.
 1. Sticky header (logo, links, "Book free lesson")
 2. Hero: explains the offer with four icon tiles and a live-lesson photo (Jairo in
    the video-call window)
-3. Flag strip: 7 country flags and "400+ students from 20 countries"
+3. Flag strip: 8 country flags and "410+ students from 20+ countries"
 4. Who it's for: four photo/icon cards
 5. Inside a lesson: photo with the "¡Muy bien! Otra vez…" card (Ulises) and a
    four-step lesson timeline
 6. Three simple steps: three outlined cards
 7. Pricing banner, light cream: $0 first lesson, $32 per lesson
-8. Stats band, dark teal: 400+ students, 14,000+ lessons, 20 countries
+8. Stats band, dark teal: 410+ students, 16,000+ combined teaching hours, 20+ countries
 9. Booking: "Ready when you are. Pick a time." with the interactive booking card
 10. Comparison table: SpanishBridge vs language apps vs tutor marketplaces
 11. Teachers: Ulises Flores and Jairo Cisneros
@@ -123,6 +123,12 @@ you pick teacher, day and time.
   Each subsequent lesson costs **$32 USD**.
 - Keep the stats band to three items. Leave out any discount until the owner
   confirms a promotion.
+- The two teachers have **30+ years of combined experience**. Use **16,000+
+  combined teaching hours** as the single measure of lessons taught. Keep
+  individual teacher totals separate from the combined figure.
+- Keep the heading "Our students come from teams at" above the logos. The
+  owner confirmed Salesforce and the flags of France and Italy. The logos
+  refer to students' employers. Avoid implying corporate partnerships.
 - The hero **explains first**: no booking calendar in the hero. The booking card
   sits directly below the stats band.
 - The company logos are in **full colour**, in this order: Meta, Nike, Salesforce,
@@ -141,10 +147,7 @@ you pick teacher, day and time.
 
 ## Open items to settle before the site goes live
 
-- **Track record:** "14,000+ lessons" vs "15,000+ hours". Pick one figure.
-- **Confirm** there really are students from Salesforce and from France (neither
-  appears in the current reviews), and get students' permission to show their
-  employers' names and logos.
+- Check consent to display the students' employers and logos before launch.
 - **Buttons are placeholders.** "Book free lesson" and "Log in" don't go anywhere
   yet. The real booking page today is https://spanishbridge.net/class-trial/. The
   booking card's dates are examples.
