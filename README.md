@@ -4,10 +4,11 @@ A new homepage design for **spanishbridge.net**: 1-on-1 online Spanish lessons w
 certified teachers. Its goal is to get visitors to book the free first lesson.
 
 - **New here?** Start with [GETTING-STARTED.md](GETTING-STARTED.md).
-- **Changing the site:** start a Claude Code session on this repository and describe
-  the change in your own words. Claude reads [CLAUDE.md](CLAUDE.md) first.
-- **Live website:** `https://<your-github-name>.github.io/<this-repository-name>/`.
-  It updates automatically a minute or two after each change reaches `main`.
+- **Changing the site:** ask your GitHub-connected assistant to read
+  [CLAUDE.md](CLAUDE.md) first, then describe the change in your own words.
+- **Public preview:** [SpanishBridge on GitHub Pages](https://joaocisnerosz.github.io/SpanishBridge/).
+  Updates to `main` publish automatically. The preview uses sample booking times and
+  requests that search engines skip it. The WordPress site remains separate.
 
 ## What's inside
 
@@ -15,7 +16,8 @@ certified teachers. Its goal is to get visitors to book the free first lesson.
 |---|---|
 | `index.html` | The homepage: one self-contained page, no build step |
 | `assets/img/` | Teacher and student photos, country flags, company logos, SpanishBridge shield |
-| `setup/deploy.yml` | Publishing instructions; Claude moves this to `.github/workflows/` during first-time setup |
+| `.github/workflows/deploy.yml` | Publishes only the homepage and assets to GitHub Pages |
+| `.github/check-preview.mjs` | Tests the page at 390 and 1440 pixels in a separate read-only job |
 | `CLAUDE.md` | Project briefing, design system and decisions so far, for Claude |
 | `GETTING-STARTED.md` | Step-by-step setup guide for the owner |
 
